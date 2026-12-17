@@ -73,7 +73,8 @@
       "pages": [
         "docs/api-reference/extract-routing",
         "docs/api-reference/parse",
-        "docs/api-reference/types"
+        "docs/api-reference/types",
+        "docs/api-reference/react-ui"
       ]
     },
     {
