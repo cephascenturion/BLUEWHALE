@@ -59,6 +59,7 @@
         "docs/guides/flutter-web-bigint",
         "docs/guides/qr-and-deeplink-routing",
         "docs/guides/cli-debugging",
+        "docs/guides/deposit-quarantine-runbook",
         "docs/guides/conformance"
       ]
     },
